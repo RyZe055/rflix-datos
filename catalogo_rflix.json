@@ -1,0 +1,109 @@
+  "destacado": {
+    "titulo": "LEGO Harry Potter y la cámara secreta",
+    "descripcion": "El regreso de Harry Potter a Hogwarts desata una antigua amenaza: alguien ha abierto la Cámara Secreta y una fuerza oscura petrifica a los estudiantes. Con las sospechas apuntando hacia él, Harry deberá descifrar el enigma del diario de Tom Riddle antes de que el Basilisco cobre una nueva víctima.",
+    "id": "A-AIOQWZunk"
+  },
+  "peliculas": [
+    { "titulo": "LEGO Harry Potter y la cámara secreta", "id": "A-AIOQWZunk" },
+    { "titulo": "LEGO Harry Potter y la piedra filosofal", "id": "KEI29S7lQJM" },
+    { "titulo": "The Quarry", "id": "c0WNCvurz9U" },
+    { "titulo": "Amanda the Adventurer - The Full Movie", "id": "1sVZnlvjG10" },
+    { "titulo": "Is Simon There? (short horror film)", "id": "RicdpZzL3GE" },
+    { "titulo": "Erica: La Película Completa en Español", "id": "SMz46F5dVdQ" }
+  ],
+  "series": [
+       {
+      "nombre": "Dying Light",
+      "temporadas": {
+        "Temporada 1": [
+          { "titulo": "1x01: El despertar de Harran", "id": "UAGBlW14ttM" },
+          { "titulo": "1x02: Luces fuera", "id": "xrokAHBz6LU" },
+          { "titulo": "1x03: El cargamento del cielo", "id": "-nGNaLpN76o" },
+          { "titulo": "1x04: El precio de la traición", "id": "-heVp4wssUs" },
+          { "titulo": "1x05: Lazos de sangre: Parte I", "id": "h2m4nLE41qM" },
+          { "titulo": "1x06: Lazos de sangre: Parte II", "id": "SDw8FMuguHI" },
+          { "titulo": "1x07: Bienvenidos al foso", "id": "7-GkuTJB_0s" },
+          { "titulo": "1x08: Promesas de salvación", "id": "UFaMw439C_4" },
+          { "titulo": "1x09: Reliquias del pasado", "id": "9B_hOkz-cog" },
+          { "titulo": "1x10: Último recurso", "id": "EzFgOsqdxkQ" }
+        ]
+      }
+    },
+        {
+      "nombre": "Outlast",
+      "temporadas": {
+        "Temporada 1": [
+          { "titulo": "1x01: La puerta de Mount Massive", "id": "sDEzd7JMknk" },
+          { "titulo": "1x02: Pasillos de sangre", "id": "F25prc1vfyk" },
+          { "titulo": "1x03: El rastro del cañón", "id": "jWa-FYZyT4M" },
+          { "titulo": "1x04: El origen del horror", "id": "H-sPSfEncQc" }
+        ],
+        "Temporada 2": [
+          { "titulo": "2x01: El amanecer de la fe", "id": "38O-j-pHzGc" },
+          { "titulo": "2x02: Las pruebas de la carne", "id": "8UqDzoX_tds" },
+          { "titulo": "2x03: El llanto de los inocentes", "id": "ZiPw1C0jFH0" },
+          { "titulo": "2x04: La sentencia del pozo", "id": "b-NIYqENT6M" },
+          { "titulo": "2x05: Sacrificio y ceniza", "id": "b1QwMwAGeac" },
+          { "titulo": "2x06: El fin de los tiempos", "id": "_N98AA_HvN4" }
+        ]
+      }
+    },
+        {
+      "nombre": "Marvel's Spider-Man",
+      "temporadas": {
+        "Temporada 1": [
+          { "titulo": "T1 E1: El evento principal", "id": "YVsvNRzKhvc" },
+          { "titulo": "T1 E2: Mi otro trabajo", "id": "c1-OqJx2mqo" },
+          { "titulo": "T1 E3: Se ruega no tocar", "id": "kovLt-z2xbA" },
+          { "titulo": "T1 E4: Un regreso impactante", "id": "RcKpePOsthI" },
+          { "titulo": "T1 E5: El descubrimiento", "id": "7LdccBO7Nls" },
+          { "titulo": "T1 E6: A las brasas", "id": "6beEiIaC4cI" },
+          { "titulo": "T1 E7: Siguiendo el rastro", "id": "f1v3LUXuEHc" },
+          { "titulo": "T1 E8: Abastecimiento", "id": "Sv4RwkJVr5w" },
+          { "titulo": "T1 E9", "id": "iqRCqG9-0f4" },
+          { "titulo": "T1 E10", "id": "R3WSfejqwNo" },
+          { "titulo": "T1 E11: Peso pesado", "id": "gi53b99Zsck" },
+          { "titulo": "T1 E12", "id": "WEGIWQBOIQ8" },
+          { "titulo": "T1 E13", "id": "Xz4Jfrs2yOA" },
+          { "titulo": "T1 E14", "id": "zttidgz9EWA" },
+          { "titulo": "T1 E15", "id": "NLq8FHfMaZw" },
+          { "titulo": "T1 E16", "id": "1HoWEAkeLgM" }
+        ],
+        "Temporada 2": [
+          { "titulo": "T2 E1", "id": "GtEndPGfqNI" },
+          { "titulo": "T2 E2", "id": "v6cti38yAlk" },
+          { "titulo": "T2 E3", "id": "MX9J5t_vs7M" },
+          { "titulo": "T2 E4", "id": "I_Htt2I5fHg" },
+          { "titulo": "T2 E5", "id": "rw5qc2QlscE" },
+          { "titulo": "T2 E6", "id": "Ivdv2UPhvBE" }
+        ]
+      }
+    },
+        {
+      "nombre": "Little Misfortune",
+      "temporadas": {
+        "Temporada 1": [
+          { "titulo": "1x01: El premio de la felicidad", "id": "QC61GadJ9b8" },
+          { "titulo": "1x02: Caminos oscuros", "id": "ASU7zaTdbC0" },
+          { "titulo": "1x03: El rastro del zorro", "id": "DMxzNPWuYDg" },
+          { "titulo": "1x04: Jaulas y decisiones", "id": "iyMi01ZakUw" },
+          { "titulo": "1x05: Luces y sombras", "id": "9JhwlhGkrOI" },
+          { "titulo": "1x06: El diario secreto", "id": "3gnaeI2KKhc" },
+          { "titulo": "1x07: Una última sonrisa", "id": "Bv3g2-NTVPc" }
+        ]
+      }
+    },
+        {
+      "nombre": "Amanda the Adventurer",
+      "temporadas": {
+        "Temporada 1": [
+          { "titulo": "1x01: Innocent Shopping", "id": "mJlEmb-Susk" },
+          { "titulo": "1x02: Fresh Meat", "id": "H5Aeky5dWNQ" },
+          { "titulo": "1x03: Talking Walls", "id": "MIECH1rX90I" },
+          { "titulo": "1x04: Lost in the Woods", "id": "a3HyaqGHlF8" },
+          { "titulo": "1x05: The Final Harvest", "id": "KisSXGr20gc" }
+        ]
+      }
+    }
+  ]
+}
